@@ -9,6 +9,124 @@ export default withMermaid(
     base: '/',
     cleanUrls: true,
 
+    locales: {
+      root: {
+        label: 'English',
+        lang: 'en-US',
+      },
+      zh: {
+        label: '简体中文',
+        lang: 'zh-Hans',
+        link: '/zh/',
+        themeConfig: {
+          nav: [
+            { text: '首页', link: '/zh/' },
+            { text: '指南', link: '/zh/guide/introduction' },
+            { text: '团队', link: '/zh/team' },
+            {
+              text: '示例',
+              items: [
+                { text: 'UI Inspector', link: 'https://github.com/idosal/ui-inspector' },
+                {
+                  text: '服务端示例',
+                  items: [
+                    { text: 'TypeScript', link: '/zh/guide/server/typescript/usage-examples' },
+                    { text: 'Ruby', link: '/zh/guide/server/ruby/usage-examples' },
+                    { text: 'Python', link: '/zh/guide/server/python/usage-examples' },
+                  ],
+                },
+                {
+                  text: '客户端示例',
+                  items: [{ text: '概览', link: '/zh/guide/client/overview' }],
+                },
+              ],
+            },
+            {
+              text: '包',
+              items: [
+                { text: '@mcp-ui/client', link: 'https://www.npmjs.com/package/@mcp-ui/client' },
+                { text: '@mcp-ui/server', link: 'https://www.npmjs.com/package/@mcp-ui/server' },
+                { text: 'mcp_ui_server Gem', link: 'https://rubygems.org/gems/mcp_ui_server' },
+                { text: 'mcp-ui-server (PyPI)', link: 'https://pypi.org/project/mcp-ui-server/' },
+              ],
+            },
+          ],
+          sidebar: {
+            '/zh/guide/': [
+              {
+                text: '开始',
+                items: [
+                  { text: '介绍', link: '/zh/guide/introduction' },
+                  { text: '安装', link: '/zh/guide/getting-started' },
+                  { text: '核心概念', link: '/zh/guide/protocol-details' },
+                  { text: '可嵌入 UI', link: '/zh/guide/embeddable-ui' },
+                  { text: '受支持的宿主', link: '/zh/guide/supported-hosts' },
+                ],
+              },
+              {
+                text: '协议集成',
+                collapsed: false,
+                items: [
+                  { text: 'MCP Apps', link: '/zh/guide/mcp-apps' },
+                  { text: 'Apps SDK（ChatGPT）', link: '/zh/guide/apps-sdk' },
+                ],
+              },
+              {
+                text: '服务端 SDK',
+                collapsed: false,
+                items: [
+                  {
+                    text: 'TypeScript',
+                    collapsed: false,
+                    items: [
+                      { text: '概览', link: '/zh/guide/server/typescript/overview' },
+                      { text: '教程', link: '/zh/guide/server/typescript/walkthrough' },
+                      { text: '用法与示例', link: '/zh/guide/server/typescript/usage-examples' },
+                    ],
+                  },
+                  {
+                    text: 'Ruby',
+                    collapsed: false,
+                    items: [
+                      { text: '概览', link: '/zh/guide/server/ruby/overview' },
+                      { text: '教程', link: '/zh/guide/server/ruby/walkthrough' },
+                      { text: '用法与示例', link: '/zh/guide/server/ruby/usage-examples' },
+                    ],
+                  },
+                  {
+                    text: 'Python',
+                    collapsed: false,
+                    items: [
+                      { text: '概览', link: '/zh/guide/server/python/overview' },
+                      { text: '教程', link: '/zh/guide/server/python/walkthrough' },
+                      { text: '用法与示例', link: '/zh/guide/server/python/usage-examples' },
+                    ],
+                  },
+                ],
+              },
+              {
+                text: '客户端 SDK',
+                collapsed: false,
+                items: [
+                  { text: '概览', link: '/zh/guide/client/overview' },
+                  { text: '教程', link: '/zh/guide/client/walkthrough' },
+                  { text: 'AppRenderer', link: '/zh/guide/client/app-renderer' },
+                ],
+              },
+            ],
+          },
+          docFooter: { prev: '上一页', next: '下一页' },
+          outline: { level: [2, 3], label: '本页目录' },
+          darkModeSwitchLabel: '外观',
+          lightModeSwitchTitle: '切换到浅色主题',
+          darkModeSwitchTitle: '切换到深色主题',
+          sidebarMenuLabel: '菜单',
+          returnToTopLabel: '返回顶部',
+          langMenuLabel: '切换语言',
+        },
+      },
+    },
+
     head: [
       ['meta', { name: 'theme-color', content: '#3c82f6' }],
       ['meta', { name: 'og:type', content: 'website' }],
